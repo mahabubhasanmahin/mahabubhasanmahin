@@ -80,7 +80,7 @@ A BFS-based web crawler implementation demonstrating graph traversal and crawlin
 ## 📈 Competitive Programming
 
 - 🔹 Codeforces Handle: **MahabubHasanMahin**
-- 🔹 Solved Problems: **170+**
+- 🔹 Solved Problems: **250+**
 - 🔹 Focus Areas: **Algorithms, Data Structures, Problem Solving**
 .
 ---
