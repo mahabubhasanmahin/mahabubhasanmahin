@@ -1,87 +1,77 @@
-# Hi 👋, I'm MD Mahabub Hasan Mahin
+# Hi 👋, I'm Md. Mahabub Hasan Mahin
 
-### Computer Science Student • Software Developer • AI Explorer
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=mahabubhasanmahin&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+### Final-semester CSE Student • C++ Problem Solver • Seeking Internships
 
-## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox&logoColor=white)](https://mahabubhasanmahin.netlify.app/)         [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/md-mahabub-hasan-mahin-54908229a)           [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/md.mahin.2002)           [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahabubhassan678@gmail.com)
+I'm a final-semester Computer Science & Engineering student at **Green University of Bangladesh**. I practice problem solving in **C++** and build projects across web, backend, networking and Linux tools.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+- 🎯 Seeking internships in **Software Development, IT Support, Technical Operations, or Technical Talent Acquisition**
+- 📝 Currently working on a **research paper**
+- 🏆 **170+** problems solved on Codeforces
+- 📍 Kanchan, Narayanganj, Bangladesh
+- 📫 **mahabubhasanmahin231@gmail.com**
+
+## 🌐 Connect with me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mahabubhasanmahin.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mahabub-hasan-mahin/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/MahabubHasanMahin)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/LEETCODE_USERNAME/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahabubhasanmahin231@gmail.com)
+
+## 💻 Tech Stack
+
+**Languages**
+
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+**Web & Backend**
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+
+**Databases & Cloud**
+
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
+
 ## 📌 Featured Projects
 
-### 🛡️ Smart Safety Awareness Network
-A smart safety awareness platform focused on improving public safety, emergency awareness, and communication systems.
+| Project | What it does | Tech |
+|---|---|---|
+| 🔔 [Alert & Notification System](https://github.com/mahabubhasanmahin/Alert-Notification-System) | Client-server app that handles multiple clients at once and tracks alerts using multithreading | Java, Swing, Sockets |
+| 🔐 [Cipher Vault](https://github.com/mahabubhasanmahin/Cipher-Vault) | Web app that encrypts text and files in the browser, with user login and secure file storage | Flask, MongoDB, JavaScript |
+| 🍽️ [FoodieHub](https://github.com/mahabubhasanmahin/FoodieHub) | Food ordering website with user login, shopping cart and order management | PHP, MySQL, HTML/CSS, JS |
+| 🛡️ [Smart Safety Awareness Network](https://github.com/mahabubhasanmahin/Smart-Safety-Awareness-Network) | Safety website with SOS alerts, incident reporting and interactive maps | JavaScript, Firebase, Supabase |
+| 🧹 [Duplicate File Finder](https://github.com/mahabubhasanmahin/Duplicate-File-Finder) | Command-line tool that finds duplicate files using hashes and detects empty files and folders | Bash, Linux |
 
-**Tech Stack:** Java, Networking
+### More projects
 
-🔗 Repo: https://github.com/mahabubhasanmahin/Smart-Safety-Awareness-Network
-
----
-
-### 🤖 AI Face Age Detection
-AI-powered face age detection system using computer vision and machine learning techniques.
-
-**Tech Stack:** Python, OpenCV, AI
-
-🔗 Repo: https://github.com/mahabubhasanmahin/AI_Face_Age_Detection
+- 🤖 [AI Face Age Detection](https://github.com/mahabubhasanmahin/AI_Face_Age_Detection): face age prediction with Python & OpenCV
+- 📚 [E-Learning Quiz Platform](https://github.com/mahabubhasanmahin/E-Learning-Quiz-Platform): quiz system built with Java & MySQL
+- 💻 [Restaurant Management System](https://github.com/mahabubhasanmahin/Restaurant-Management-System-Assembly): console program in 8086 Assembly
 
 ---
 
-### 🍽️ FoodieHub
-Modern restaurant and food ordering web application with responsive UI and food management features.
+## 🎓 Education & Training
 
-**Tech Stack:** HTML, CSS, JavaScript, PHP
-
-🔗 Repo: https://github.com/mahabubhasanmahin/FoodieHub
-
----
-
-### 🔔 Alert Notification System
-A notification and alert management system designed for real-time communication and event alerts.
-
-**Tech Stack:** Java
-
-🔗 Repo: https://github.com/mahabubhasanmahin/Alert-Notification-System
-
----
-
-### 📚 E-Learning Quiz Platform
-Java and MySQL based quiz and learning management system for students and educators.
-
-**Tech Stack:** Java, MySQL
-
-🔗 Repo: https://github.com/mahabubhasanmahin/E-Learning-Quiz-Platform-Java-MySQL-
-
----
-
-### 💻 Restaurant Management System
-Restaurant management software developed using Assembly Language concepts and low-level programming.
-
-**Tech Stack:** Assembly Language
-
-🔗 Repo: https://github.com/mahabubhasanmahin/Restaurant-Management-System-Assembly-
-
----
-
-### 🧠 BFS Web Crawler Algorithm Project
-A BFS-based web crawler implementation demonstrating graph traversal and crawling concepts.
-
-**Tech Stack:** Java, Algorithms
-
-🔗 Repo: https://github.com/mahabubhasanmahin/Algorithm-Project/tree/main/WebCrawler_Using_BFS-20241119T062038Z-001/WebCrawler_Using_BFS
-
----
-
-## 📈 Competitive Programming
-
-- 🔹 Codeforces Handle: **MahabubHasanMahin**
-- 🔹 Solved Problems: **250+**
-- 🔹 Focus Areas: **Algorithms, Data Structures, Problem Solving**
-.
----
-⭐ From mahabubhasanmahin
+- **B.Sc. in CSE**, Green University of Bangladesh (2023 – Present, Final Semester)
+- **Python (Django) Training**, 80 hours, IIT, Jahangirnagar University
+- **Cyber Hygiene Training**, The Asia Foundation & SAJIDA Foundation
+- **Intra Green Programming Contest (IGPC) 2026**, Participant
