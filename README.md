@@ -6,7 +6,7 @@ I'm a final-semester Computer Science & Engineering student at **Green Universit
 
 - 🎯 Seeking internships in **Software Development, IT Support, Technical Operations, or Technical Talent Acquisition**
 - 📝 Currently working on a **research paper**
-- 🏆 **170+** problems solved on Codeforces
+- 🏆 **250+** problems solved on Codeforces & LeetCode
 - 📍 Kanchan, Narayanganj, Bangladesh
 - 📫 **mahabubhasanmahin231@gmail.com**
 
